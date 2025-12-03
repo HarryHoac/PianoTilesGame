@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 17e3abe996d5a764d950dc647fb65b21
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - audioSrc: {instanceID: 0}
+  - judgeLine: {instanceID: 0}
+  - notePrefab: {fileID: 4284785742196333257, guid: ee384acc4fa2c1d48a4423af0bc31d15, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
